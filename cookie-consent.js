@@ -1,21 +1,11 @@
-/* Cookie consent + consent-gated Google Analytics (GDPR) */
+/* Cookie consent banner + floating buttons.
+   NOTE (2026-12-03): Google Analytics is NOT gated by this banner any more —
+   every page loads it directly via the gtag snippet in <head>, like the other
+   Anwaar Digital sites. This file only shows/hides the banner and manages
+   the floating buttons. */
 (function () {
   'use strict';
-  var GA_ID = 'G-Y1L9MCHLC4';
   var KEY = 'ad_cookie_consent_v1';
-
-  function loadGA() {
-    if (window.__gaLoaded) return;
-    window.__gaLoaded = true;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(s);
-    window.gtag('js', new Date());
-    window.gtag('config', GA_ID);
-  }
 
   function hideBanner() {
     var b = document.getElementById('adCookieBanner');
@@ -35,7 +25,7 @@
       'box-shadow:0 -2px 18px rgba(0,0,0,.35);font-family:inherit';
     b.innerHTML =
       '<span style="max-width:640px">We use cookies for analytics (Google Analytics) ' +
-      'to understand visits and improve our website. Accept to allow analytics cookies, or decline.</span>' +
+      'to understand visits and improve our website.</span>' +
       '<span style="display:flex;gap:10px;flex-wrap:wrap">' +
       '<button type="button" id="adCookieAccept" style="background:#d4af37;color:#0A3D2E;border:0;' +
       'border-radius:20px;padding:9px 28px;font-weight:700;cursor:pointer;font-size:14px">Accept</button>' +
@@ -45,7 +35,7 @@
     document.body.appendChild(b);
     document.getElementById('adCookieAccept').onclick = function () {
       try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
-      hideBanner(); loadGA(); placeFloats();
+      hideBanner(); placeFloats();
     };
     document.getElementById('adCookieDecline').onclick = function () {
       try { localStorage.setItem(KEY, 'declined'); } catch (e) {}
@@ -56,7 +46,7 @@
   function init() {
     var c = null;
     try { c = localStorage.getItem(KEY); } catch (e) {}
-    if (c === 'accepted') { loadGA(); return; }
+    if (c === 'accepted') return;
     if (c === 'declined') return;
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', showBanner);
