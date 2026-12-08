@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://anwaardigital.com/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/ai/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://anwaardigital.com/cybersecurity.html</loc>
@@ -122,7 +128,7 @@
   </url>
   <url>
     <loc>https://anwaardigital.com/blog.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -291,6 +297,24 @@
   <url>
     <loc>https://anwaardigital.com/apps/video-player.html</loc>
     <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-phone-as-tv-remote-2026.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-google-password-manager-android-2026.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-nfc-android-phone-2026.html</loc>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -505,5 +529,177 @@
   <url>
     <loc>https://anwaardigital.com/blog/how-to-take-better-photos-android-phone-2026.html</loc>
     <lastmod>2026-10-25</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-mobile-hotspot-safely-2026.html</loc>
+    <lastmod>2026-10-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-share-files-android-pc-without-cable-2026.html</loc>
+    <lastmod>2026-10-26</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-manage-android-app-notifications-2026.html</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-offline-maps-android-2026.html</loc>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/give-old-android-phone-second-life-2026.html</loc>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-print-from-android-phone-2026.html</loc>
+    <lastmod>2026-10-28</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-check-android-battery-health-2026.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-customise-android-lock-screen-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-fix-overheating-android-phone-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-organize-android-home-screen-2026.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-set-up-esim-android-phone-2026.html</loc>
+    <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-check-if-android-phone-hacked-2026.html</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-set-up-android-phone-elderly-parents-2026.html</loc>
+    <lastmod>2026-11-02</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-clipboard-history-safely-2026.html</loc>
+    <lastmod>2026-11-03</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-auto-safely-2026.html</loc>
+    <lastmod>2026-11-04</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-fix-low-volume-clean-android-speakers-safely-2026.html</loc>
+    <lastmod>2026-11-05</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-pay-with-android-phone-contactless-payments-2026.html</loc>
+    <lastmod>2026-11-06</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-backup-restore-whatsapp-chats-android-2026.html</loc>
+    <lastmod>2026-11-07</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-set-up-vpn-android-2026.html</loc>
+    <lastmod>2026-11-08</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-remove-bloatware-android-without-root-2026.html</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-set-up-two-factor-authentication-android-2026.html</loc>
+    <lastmod>2026-11-10</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-record-phone-calls-android-2026.html</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-quick-share-android-2026.html</loc>
+    <lastmod>2026-11-12</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-find-remove-duplicate-photos-android-2026.html</loc>
+    <lastmod>2026-11-13</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-set-up-new-android-phone-2026.html</loc>
+    <lastmod>2026-11-14</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-google-lens-android-phone-2026.html</loc>
+    <lastmod>2026-11-15</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-accessibility-features-2026.html</loc>
+    <lastmod>2026-11-16</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-google-assistant-android-phone-2026.html</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-change-default-apps-android-phone-2026.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-private-space-2026.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-find-my-device-2026.html</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-fix-android-apps-that-keep-crashing-2026.html</loc>
+    <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-guest-mode-multiple-users-2026.html</loc>
+    <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-phone-as-webcam-2026.html</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-do-not-disturb-2026.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-live-caption-2026.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-one-handed-mode-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-android-safe-mode-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-fix-wifi-problems-android-phone-2026.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-use-voice-typing-android-2026.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/blog/how-to-lock-apps-android-phone-2026.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://anwaardigital.com/apps/document-scanner.html</loc>
+    <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

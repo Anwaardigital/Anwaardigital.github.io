@@ -305,25 +305,29 @@ a{text-decoration:none;color:inherit}
 .footer-links{margin-bottom:16px}
 .footer-links a{color:var(--muted);font-size:.9rem;transition:color .2s}
 .footer-links a:hover{color:var(--gold)}
-.footer-email{color:var(--gold)!important;font-weight:700;font-size:1rem;margin:18px 0 8px;word-break:break-all}
-.footer-email a{color:var(--gold)!important}
+.footer-email{color:var(--gold)!important;font-weight:700;font-size:1rem;margin:18px 0 8px}
+.footer-email a{color:var(--gold)!important;overflow-wrap:anywhere}
 .copyright{font-size:.82rem!important;opacity:.7}
 
 /* ---------- WhatsApp float ---------- */
 .wa-float{
-  position:fixed;bottom:24px;right:24px;z-index:999;
+  position:fixed;bottom:76px;right:16px;z-index:999;
   width:60px;height:60px;border-radius:50%;
   background:#25D366;display:flex;align-items:center;justify-content:center;font-size:1.9rem;
   box-shadow:0 8px 24px rgba(37,211,102,.45);transition:transform .2s;
 }
 .wa-float:hover{transform:scale(1.1)}
 
+/* Menu khula ho to back-to-top button chhupao (warna menu ke button se takrata hai) */
+body.menu-open #backToTop{opacity:0!important;visibility:hidden!important}
+
 /* ---------- Responsive ---------- */
 @media(max-width:768px){
   .nav-links{
-    position:fixed;top:64px;right:0;left:0;flex-direction:column;gap:0;
-    background:rgba(6,42,32,.98);padding:10px 0 20px;
+    position:fixed;top:64px;right:0;left:0;flex-direction:column;gap:8px;
+    background:rgba(6,42,32,.98);padding:10px 16px 20px;
     transform:translateY(-130%);transition:transform .3s;border-bottom:1px solid rgba(255,215,0,.15);
+    max-height:calc(100vh - 64px);overflow-y:auto;
   }
   .nav-links.open{transform:translateY(0)}
   .nav-links li{width:100%;text-align:center}
@@ -974,3 +978,29 @@ body.light-mode .gold-text{color:#a07e12}
 .guide-emoji{font-size:2.6rem;display:block;margin-bottom:12px}
 .guide-card h3{font-size:1.1rem;font-weight:600;margin-bottom:8px;color:var(--text)}
 .guide-card p{font-size:.88rem;color:var(--muted);line-height:1.6}
+
+/* ---------- Real icons (no emoji) — added 2026-11-06 ---------- */
+.brand-icon{display:inline-flex;align-items:center}
+.brand-icon img{width:34px;height:34px;border-radius:50%;display:block;object-fit:cover}
+.cat-icon{color:var(--gold)}
+.cat-icon svg,.cat-icon img{width:46px;height:46px;display:block}
+.cat-icon img{border-radius:12px;object-fit:cover}
+.why-icon svg{width:34px;height:34px}
+.nl-icon svg{width:44px;height:44px}
+.contact-icon{color:#25d366}
+.contact-icon svg{width:52px;height:52px}
+.contact-row .icon{color:var(--gold)}
+.contact-row .icon.wa{color:#25d366}
+.contact-row .icon.yt{color:#ff0000}
+.contact-row .icon svg{width:22px;height:22px;vertical-align:-4px}
+.social-links a{color:var(--gold)}
+.social-links a svg{width:22px;height:22px;display:block}
+.footer-social a{color:var(--gold);text-decoration:none}
+.footer-social a svg{width:16px;height:16px;vertical-align:-3px;margin-right:4px}
+.footer-brand img{width:30px;height:30px;border-radius:50%;vertical-align:-8px;margin-right:6px;object-fit:cover}
+.auth-brand img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.dark-toggle svg{width:20px;height:20px;vertical-align:middle}
+.share-btn svg{width:17px;height:17px}
+.section-tag svg{width:13px;height:13px;vertical-align:-1px;margin-right:5px}
+.hero-badge svg{width:14px;height:14px;vertical-align:-2px;margin-right:5px}
+.btn svg,.rq-btn svg,.nl-btn svg,.btn-auth svg{width:16px;height:16px;vertical-align:-3px;margin-right:5px}
