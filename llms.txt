@@ -1,0 +1,13 @@
+# Anwaar Digital
+
+> Anwaar Digital is the free apps and tools platform by Malik Anwaar. It offers free Android apps, browser tools, Anwaar AI, and guides in Urdu and English.
+
+Homepage: https://anwaardigital.com
+
+## Key pages
+
+- [Anwaar AI](https://anwaardigital.com/ai/): free AI assistant, chat in Urdu, Roman Urdu or English, create images, get help with writing, CVs and Islamic questions
+- [Free Tools](https://freetools.anwaardigital.com): 129 free browser tools in six languages, no signup
+- [CyberSec Hub](https://cybersechub.anwaardigital.com): free cybersecurity guides, exams and missions in English and Urdu
+- [GlobalStream](https://globalstream.anwaardigital.com): live world news, weather, gold and currency rates and prayer times in 16 languages
+- [About Malik Anwaar](https://anwaardigital.com/#about): Islamic Scholar, AI Product Builder, Website and Android App Developer, Cybersecurity and SEO Specialist, Founder of Anwaar Digital
