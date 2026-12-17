@@ -1,6 +1,6 @@
 # Anwaar Digital
 
-> Anwaar Digital (https://anwaardigital.com) is the free apps, tools and Islamic books platform founded by Malik Muhammad Anwaar of Punjab, Pakistan. Everything is free: 28+ Android apps and games, Anwaar AI (a free AI assistant), 600 Islamic audio books and 600 Islamic PDF books in Urdu, plus sister sites with 129 free browser tools, cybersecurity guides and live world news. Content is mainly in English and Urdu.
+> Anwaar Digital (https://anwaardigital.com) is the free apps, tools and Islamic books platform founded by Malik Muhammad Anwaar of Punjab, Pakistan. Everything is free: 28+ Android apps and games, Anwaar AI (a free AI assistant), 600 Islamic audio books and 600 Islamic PDF books in Urdu, plus sister sites with 139 free browser tools, cybersecurity guides and live world news. Content is mainly in English and Urdu.
 
 Last updated: 2026-12-17
 
@@ -20,7 +20,7 @@ Malik Muhammad Anwaar — Islamic Scholar | AI Product Builder | Website & Andro
 
 ## Sister sites
 
-- [Free Tools](https://freetools.anwaardigital.com): 129 free browser tools in six languages, no signup.
+- [Free Tools](https://freetools.anwaardigital.com): 139 free browser tools in six languages, no signup.
 - [CyberSec Hub](https://cybersechub.anwaardigital.com): free cybersecurity guides, exams and missions in English and Urdu.
 - [GlobalStream](https://globalstream.anwaardigital.com): live world news, weather, gold and currency rates, prayer times and a live flight map, in 16 languages.
 
