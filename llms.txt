@@ -12,9 +12,9 @@ Malik Muhammad Anwaar — Islamic Scholar | AI Product Builder | Website & Andro
 
 - [Homepage](https://anwaardigital.com): free Android apps and games (Islamic apps, tools, games), developer introduction and FAQ. Apps are 100% free, tested before publishing, each APK page lists its SHA-256 hash.
 - [Anwaar AI](https://anwaardigital.com/ai/): free AI assistant, no signup to start. Chat in Urdu, Roman Urdu, English or Arabic, create images, get help with writing, CVs, study and Islamic questions. Chats are stored only in the user's browser.
-- [Islamic Books](https://anwaardigital.com/books.html): 200 free Islamic audio books and 200 free Islamic PDF books in Urdu — Quran with Urdu translation and tafsir (Kanz-ul-Iman), Hadith (Sahih Bukhari), Hanafi Fiqh and Fatawa (Bahar-e-Shariat, Fatawa Razawiyya), Aqaid, Seerat, Islamic history, Barelvi Ulama, Tasawwuf, duas and children's books. Anwaar Digital does not host the books; every book links to its original source (archive.org or Al-Huda International) with full credit.
-- [Islamic PDF Books](https://anwaardigital.com/books/pdf-books.html): read and download the 200 free Urdu PDF books, searchable by title, author and category.
-- [Islamic Audio Books](https://anwaardigital.com/books/audio-books.html): listen to the 200 free Urdu audio books — Quran tilawat with Urdu tarjuma, Hadith dars, Seerat, bayanat and naats.
+- [Islamic Books](https://anwaardigital.com/books.html): 375 free Islamic audio books and 483 free Islamic PDF books in Urdu — Quran with Urdu translation and tafsir (Kanz-ul-Iman), Hadith (Sahih Bukhari), Hanafi Fiqh and Fatawa (Bahar-e-Shariat, Fatawa Razawiyya), Aqaid, Seerat, Islamic history, Barelvi Ulama, Tasawwuf, duas and children's books. Anwaar Digital does not host the books; every book links to its original source (archive.org or Al-Huda International) with full credit.
+- [Islamic PDF Books](https://anwaardigital.com/books/pdf-books.html): read and download the 483 free Urdu PDF books, searchable by title, author and category.
+- [Islamic Audio Books](https://anwaardigital.com/books/audio-books.html): listen to the 375 free Urdu audio books — Quran tilawat with Urdu tarjuma, Hadith dars, Seerat, bayanat and naats.
 - [Blog](https://anwaardigital.com/blog.html): guides and articles in English and Urdu.
 - [Contact](https://anwaardigital.com/contact.html): contact and app-request form. WhatsApp: +92 328 8317526.
 
@@ -33,6 +33,6 @@ Malik Muhammad Anwaar — Islamic Scholar | AI Product Builder | Website & Andro
 
 - Are Anwaar Digital apps free? Yes, 100% free with no hidden payments; earning is only from clean ads.
 - Which platforms? Android apps (APK downloads from the website) and Windows versions; Anwaar AI and the books run in any browser.
-- Are the Islamic books free? Yes, all 382 audio and 503 PDF books are free, mainly in Urdu with a Hindi PDF Books section (https://anwaardigital.com/books/hindi-pdf-books.html), and link to their original sources with full credit.
+- Are the Islamic books free? Yes, all 375 audio and 483 PDF books are free, mainly in Urdu with a Hindi PDF Books section (https://anwaardigital.com/books/hindi-pdf-books.html), and link to their original sources with full credit.
 - What is Anwaar AI? A free AI assistant by Anwaar Digital at https://anwaardigital.com/ai/ for chat in Urdu, Roman Urdu, English and Arabic, image creation, writing, CV and Islamic-question help.
 - Who founded Anwaar Digital? Malik Muhammad Anwaar, an Islamic scholar and AI product builder from Punjab, Pakistan.

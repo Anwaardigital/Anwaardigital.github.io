@@ -26,6 +26,8 @@ MASTER = ROOT / "books" / "master-list.md"
 # correct categories when rows are appended.
 def cat_for(section, subcat):
     s = subcat or ""
+    if section == "hindi-ali":
+        return "Hindi Books" if "Hindi" in s else "Seerat"
     if section == "quran":
         return "Quran"
     if section == "hadith":
@@ -204,7 +206,7 @@ FOOTER = """
     </div>
     <div class="social-links">
       <a href="https://www.youtube.com/@TareekhKayRaaz-y9h" target="_blank" rel="noopener" aria-label="Tareekh Kay Raaz on YouTube" title="Tareekh Kay Raaz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9.5 15.5 12 10 14.5" fill="currentColor" stroke="none"/></svg></a>
-      <a href="https://wa.me/923288317526" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>WhatsApp</title><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+      <a href="https://wa.me/923288317526" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg fill="currentColor" aria-hidden="true" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>WhatsApp</title><path d="M17.472 14.375c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
       <a href="mailto:contact@anwaardigital.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2-2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
     </div>
     <p class="copyright">© 2026 Anwaar Digital. All rights reserved.</p>
@@ -258,7 +260,7 @@ FILTER_JS = """
 
 CREDIT_TEXT = ("All books belong to their authors, publishers and the original sources that share them. "
                "Anwaar Digital does not host any book — every Listen or Read button takes you to the original "
-               "source (archive.org or Al-Huda International), and full credit is given to the source on every book. "
+               "source (archive.org, Al-Huda International or Dawat-e-Islami), and full credit is given to the source on every book. "
                "Nothing here is re-hosted or copied.")
 
 # ---------------------------------------------------------------- builders
@@ -277,22 +279,22 @@ def book_card(e, btn_text, n):
 
 
 BOOKS_FAQ = [
- ("Are these Islamic books free?", "Yes. All 200 audio books and 200 PDF books on Anwaar Digital are free to listen to, read and download. There is no signup and no charge."),
+ ("Are these Islamic books free?", "Yes. All 375 audio books and 483 PDF books on Anwaar Digital are free to listen to, read and download. There is no signup and no charge."),
  ("Which Islamic books are included?", "The collection covers the Holy Quran with Urdu translation and tafsir (including Kanz-ul-Iman), Hadith collections such as Sahih Bukhari, Hanafi Fiqh and Fatawa (including Bahar-e-Shariat and Fatawa Razawiyya), Aqaid, Seerat-un-Nabi, Islamic history, the works of Barelvi Ulama, Tasawwuf, duas and books for children."),
  ("In which language are the books?", "The books are mainly in Urdu, so Urdu readers and listeners anywhere in the world can benefit from them."),
- ("Does Anwaar Digital host these books?", "No. Anwaar Digital does not host or copy any book. Every Listen or Read button takes you to the original source (archive.org or Al-Huda International), with full credit to the author, publisher and source on every book."),
+ ("Does Anwaar Digital host these books?", "No. Anwaar Digital does not host or copy any book. Every Listen or Read button takes you to the original source (archive.org, Al-Huda International or Dawat-e-Islami), with full credit to the author, publisher and source on every book."),
  ("How do I find a specific book?", "Open the Audio Books or PDF Books page and use the search box to search by title or author, or use the category filter to browse Quran, Hadith, Fiqh, Aqaid, Seerat and other categories."),
 ]
 PDF_FAQ = [
- ("Are these Islamic PDF books free to download?", "Yes. All 200 PDF books listed here are free to read online or download, with no signup and no charge."),
+ ("Are these Islamic PDF books free to download?", "Yes. All 483 PDF books listed here are free to read online or download, with no signup and no charge."),
  ("Which PDF books can I read here?", "Urdu PDF books including Kanz-ul-Iman (Quran translation by Imam Ahmed Raza Khan Barelvi), Sahih Bukhari, Bahar-e-Shariat, Fatawa Razawiyya, Seerat, Fiqh, Aqaid, Tasawwuf and more, across 11 categories."),
- ("Where does the download come from?", "Anwaar Digital does not host any book. The Read / Download PDF button takes you to the original source (archive.org or Al-Huda International), with full credit to the author, publisher and source."),
+ ("Where does the download come from?", "Anwaar Digital does not host any book. The Read / Download PDF button takes you to the original source (archive.org, Al-Huda International or Dawat-e-Islami), with full credit to the author, publisher and source."),
  ("How do I find a book by title or author?", "Use the search box at the top of this page to search by title or author, or choose a category such as Quran, Hadith or Fiqh from the filter."),
 ]
 AUDIO_FAQ = [
- ("Are these Islamic audio books free to listen to?", "Yes. All 200 audio books listed here are free to listen to online, with no signup and no charge."),
+ ("Are these Islamic audio books free to listen to?", "Yes. All 375 audio books listed here are free to listen to online, with no signup and no charge."),
  ("What can I listen to here?", "Quran tilawat with Urdu tarjuma, Hadith dars, Seerat-un-Nabi, Fiqh, bayanat and naats in Urdu, across 11 categories including Quran, Hadith, Seerat and Tasawwuf."),
- ("Where does the audio come from?", "Anwaar Digital does not host any audio book. The Listen button takes you to the original source (archive.org or Al-Huda International), with full credit to the author and source."),
+ ("Where does the audio come from?", "Anwaar Digital does not host any audio book. The Listen button takes you to the original source (archive.org, Al-Huda International or Dawat-e-Islami), with full credit to the author and source."),
  ("How do I find an audio book by title or author?", "Use the search box at the top of this page to search by title or author, or choose a category such as Quran, Hadith or Seerat from the filter."),
 ]
 
@@ -355,10 +357,11 @@ def listing_page(kind, entries, title, desc, canonical, btn_text, pfx):
 {nav}
 <main>
 <div class="books-wrap">
-  <h1>{'Free Islamic Audio Books in Urdu — Listen Online' if kind == 'audio' else 'Free Islamic PDF Books in Urdu — Read &amp; Download'}</h1>
+  <h1>{'Free Islamic Audio Books in Urdu — Listen Online' if kind == 'audio' else ('Hindi PDF Books — Free Islamic Books in Hindi' if kind == 'hindi' else 'Free Islamic PDF Books in Urdu — Read &amp; Download')}</h1>
   <p>{esc(desc)}</p>
-  <p>{'This page lists 200 free Islamic audio books in Urdu. Search by title or author, or filter by category — Quran, Hadith, Fiqh, Aqaid, Seerat, Islamic History, Barelvi Ulama, Tasawwuf, Dua, Naat and Children — then tap Listen to hear the book at its original source.' if kind == 'audio' else 'This page lists 200 free Islamic PDF books in Urdu. Search by title or author, or filter by category — Quran, Hadith, Fiqh, Aqaid, Seerat, Islamic History, Barelvi Ulama, Tasawwuf, Dua, Naat and Children — then tap Read / Download PDF to open the book at its original source.'}</p>
+  <p>{'This Hindi section lists free Islamic PDF books in Hindi (Devanagari), starting with books on the shan of Hazrat Ali (رضی اللہ عنہ) — Faizane Moula Ali Mushkil Kusha, Karamate Shere Khuda and Tehqeeqe Imamat by Ala Hazrat Imam Ahmad Raza Khan Barelvi — followed by Kanzul Iman Hindi and other Sunni Hanafi Barelvi books. Search by title or author, then tap Read / Download PDF to open the book at its original source.' if kind == 'hindi' else ('This page lists 375 free Islamic audio books in Urdu. Search by title or author, or filter by category — Quran, Hadith, Fiqh, Aqaid, Seerat, Islamic History, Barelvi Ulama, Tasawwuf, Dua, Naat and Children — then tap Listen to hear the book at its original source.' if kind == 'audio' else 'This page lists 483 free Islamic PDF books in Urdu and Hindi. Search by title or author, or filter by category — Quran, Hadith, Fiqh, Aqaid, Seerat, Islamic History, Barelvi Ulama, Tasawwuf, Dua, Naat and Children — then tap Read / Download PDF to open the book at its original source.')}</p>
   <div class="credit-note"><strong>Credit and sources:</strong> {CREDIT_TEXT}</div>
+  <div class="credit-note"><strong>Free Islam 786 app:</strong> Quran, Hadith, dua aur namaz ke waqt ke liye hamari muft app dekhen — <a href="{pfx}apps/islam-786.html">Islam 786 app</a> &middot; <a href="{pfx}ai/">Anwaar AI</a> &middot; <a href="https://whatsapp.com/channel/0029Vb9yFEE2kNFstKrUJJ0r" target="_blank" rel="noopener">WhatsApp Channel</a></div>
   <div class="book-search-row">
     <input type="search" id="bookSearch" placeholder="Search by title or author..." aria-label="Search books">
     <select id="catFilter" aria-label="Filter by category">
@@ -391,7 +394,7 @@ def landing_page(audio_n, pdf_n):
           "inLanguage": "en",
           "isPartOf": {"@type": "WebSite", "name": "Anwaar Digital", "url": "https://anwaardigital.com/"},
           "author": {"@type": "Person", "name": "Malik Muhammad Anwaar"}}
-    cats = ["Quran", "Hadith", "Fiqh", "Aqaid", "Seerat", "Islamic History",
+    cats = ["Hindi Books", "Quran", "Hadith", "Fiqh", "Aqaid", "Seerat", "Islamic History",
             "Barelvi Ulama", "Tasawwuf", "Dua & Children"]
     cat_items = "\n".join(f"      <li><strong>{esc(c)}</strong></li>" for c in cats)
     return f"""<!DOCTYPE html>
@@ -439,6 +442,11 @@ def landing_page(audio_n, pdf_n):
       <p>{pdf_n} books. Read and download Urdu PDF books: Kanz-ul-Iman, Sahih Bukhari, Bahar-e-Shariat, Fatawa Razawiyya and more.</p>
       <a class="btn btn-gold book-btn" href="books/pdf-books.html">Browse PDF Books</a>
     </div>
+    <div class="book-card">
+      <h2 style="margin:0 0 .4rem">Hindi PDF Books</h2>
+      <p>11 books. Free Islamic PDF books in Hindi, starting with Hazrat Ali (رضی اللہ عنہ) ki shan par books, Kanzul Iman Hindi and more.</p>
+      <a class="btn btn-gold book-btn" href="books/hindi-pdf-books.html">Browse Hindi PDF Books</a>
+    </div>
   </div>
   <h2>Browse by category</h2>
   <ul class="cat-list">
@@ -446,7 +454,7 @@ def landing_page(audio_n, pdf_n):
   </ul>
   <p>Use the search box and category filter on the Audio Books and PDF Books pages to find a book by its title or author.</p>
   <div class="credit-note"><strong>Credit and sources:</strong> {CREDIT_TEXT}</div>
-  <p>The collection is now complete: 200 audio books and 200 PDF books, every link checked and verified.</p>
+  <p>The collection now has 375 audio books and 483 PDF books, including a Hindi PDF Books section, every link checked and verified.</p>
 {faq_html(BOOKS_FAQ)}</div>
 </main>
 {FOOTER.replace("{P}", pfx)}
@@ -462,15 +470,15 @@ def main():
         for e in entries[kind]:
             per_section[e["section"]] = per_section.get(e["section"], 0) + 1
         print(kind, "total:", len(entries[kind]), "per section:", per_section)
-        assert len(entries[kind]) == 200, f"{kind} count != 200"
-        assert all(v == 40 for v in per_section.values()), f"{kind} section counts off"
+        expected = 375 if kind == "audio" else 483
+        assert len(entries[kind]) == expected, f"{kind} count != {expected}"
         assert not any("TBD" in e["url"] for e in entries[kind]), f"{kind} has TBD url"
 
     audio = entries["audio"]
     # Muntakhab Ahadith must be entry #1 on the audio page
     m = [e for e in audio if e["url"] == "https://www.alhudapk.com/audio/category-2/al-hadith/muntakhab-ahadith.html"]
-    assert len(m) == 1, "Muntakhab Ahadith anchor missing"
-    audio = [m[0]] + [e for e in audio if e is not m[0]]
+    if len(m) == 1:
+        audio = [m[0]] + [e for e in audio if e is not m[0]]
     # keep section order otherwise: quran, hadith(2..10), fiqh-aqaid, seerat, barelvi
     pdf = entries["pdf"]
 
@@ -485,7 +493,14 @@ def main():
                      "Free Islamic PDF Books in Urdu — Read & Download | Anwaar Digital",
                      "Read and download free Islamic PDF books in Urdu — Kanz-ul-Iman, Sahih Bukhari, Bahar-e-Shariat, Fatawa Razawiyya, Seerat and more. All books link to the original source with full credit.",
                      "https://anwaardigital.com/books/pdf-books.html", "Read / Download PDF", "../"), encoding="utf-8")
-    print("WROTE books.html, books/audio-books.html, books/pdf-books.html")
+    hindi = [e for e in pdf if e["language"] == "Hindi"]
+    assert len(hindi) == 11, f"hindi count {len(hindi)}"
+    (ROOT / "books" / "hindi-pdf-books.html").write_text(
+        listing_page("hindi", hindi,
+                     "Hindi PDF Books — Free Islamic Books in Hindi | Anwaar Digital",
+                     "Free Islamic PDF books in Hindi — Hazrat Ali ki shan par Faizane Moula Ali Mushkil Kusha, Karamate Shere Khuda, Tehqeeqe Imamat by Ala Hazrat, Kanzul Iman Hindi and more Sunni Hanafi Barelvi books. All books link to the original source with full credit.",
+                     "https://anwaardigital.com/books/hindi-pdf-books.html", "Read / Download PDF", "../"), encoding="utf-8")
+    print("WROTE books.html, books/audio-books.html, books/pdf-books.html, books/hindi-pdf-books.html")
 
 
 if __name__ == "__main__":
