@@ -2,7 +2,7 @@
 
 > Anwaar Digital (https://anwaardigital.com) is the free apps, tools and Islamic books platform founded by Malik Muhammad Anwaar of Punjab, Pakistan. Everything is free: 28+ Android apps and games, Anwaar AI (a free AI assistant), 1558 free Islamic books (242 audio and 1316 PDF) in Urdu and Hindi, plus sister sites with 139 free browser tools, cybersecurity guides with 451 ethical hacking books, and live world news. Content is mainly in English and Urdu.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-30
 
 ## Founder
 
@@ -19,6 +19,14 @@ Malik Muhammad Anwaar — Islamic Scholar | AI Product Builder | Website & Andro
 - [Blog](https://anwaardigital.com/blog.html): guides and articles in English and Urdu.
 - [Contact](https://anwaardigital.com/contact.html): contact and app-request form. WhatsApp: +92 328 8317526.
 - Request a book, app or software, or give a suggestion: the homepage and books page carry this message in Urdu and English with a WhatsApp button (https://wa.me/923288317526) - if you need any book, app or software, or want to give a suggestion, contact us now.
+
+
+- [Portfolio](https://anwaardigital.com/portfolio.html): Malik Muhammad Anwaar, Founder & Technology Developer — ethical hacking, 29 Android apps, 4 websites, Anwaar AI featured, Explore My Work.
+- [Case Studies](https://anwaardigital.com/case-studies.html): CyberSec Hub (451 resources), FreeTools (139 tools), GlobalStream, Islam 786 and Anwaar AI — problem, role, decisions, testing, results.
+- [Trust & Verification](https://anwaardigital.com/trust.html): Developer Verification Profile, Public Verification ID AD-DEV-0001 (own official ID, not external certification), GitHub, app changelog and skills. Last updated 30 December 2026.
+- [Security Center](https://anwaardigital.com/security.html): Security Disclosure Policy — scope is only the 4 Anwaar Digital websites and its apps, allowed testing, prohibited actions, report steps and response time.
+- [Contact & Hire Me](https://anwaardigital.com/hire.html): hire Malik Muhammad Anwaar for Android apps, websites, AI products, cybersecurity and SEO.
+- [Windows Installation Guide](https://anwaardigital.com/windows-installation-guide.html): safe Windows download and installation steps under Downloads & Support.
 
 ## Sister sites
 
